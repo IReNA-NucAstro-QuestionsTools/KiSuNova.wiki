@@ -42,7 +42,7 @@ Figure 4: Nuclei synthesized in the magneto-rotational driven supernova explosio
 # Comparison
 
 
-It is also relevant to plot the mass fractions and abundaces for both NSM and MRSN in order to understand in which astrophysical environments nuclei are produced (see figure 5).
+It is also relevant to plot the mass fractions and abundaces for both NSM and MRSN in order to understand in which astrophysical environments light and heavy nuclei are produced (see figure 5).
  
 <p align="center">   
 <img alt="Avarages" src="https://github.com/user-attachments/assets/9250a7cb-a4ed-44c2-98f5-50e35d8330bf" />
