@@ -4,7 +4,7 @@
 <img alt="mass_elem_all_trajec_nsm_irena25" src="https://github.com/user-attachments/assets/f361fbf4-4a05-48ce-803f-b43f354ac4fb" /><br>
 <img alt="mass_elem_avg_dev_nsm_irena25" src="https://github.com/user-attachments/assets/862954c2-2e5c-445e-9cc5-3779aa762264" />
 <br>
-Ten different trajectories already provided by the WinNet example were considered. Note that Z=43 (technetium, Tc) and Z=61 (promethium, Pm) are not formed in kilonova explosions, according to these calulations. Having X(Z=43)=0 makes sense because technetium is a synthetic element. </p>
+Ten different trajectories already provided by the WinNet example were considered.
 
 # Magneto-Rotational Driven Supernova
 
