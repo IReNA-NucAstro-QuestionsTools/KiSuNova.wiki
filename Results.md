@@ -33,8 +33,8 @@ $$
 
 To generate the new trajectories, deviations of 0-5% where made to $\tau_T$ and $\tau_\rho$. After generating these, the mass fractions and abundance of the nuclei produced in this explosive environment were studied.
 <p align="center"> 
-<img width="1189" height="489" alt="mass_elem_all_trajec_nsm_irena25" src="https://github.com/user-attachments/assets/2c1b31ae-9654-4306-ad0f-da65c550b389" /> <br>
-<img width="1189" height="489" alt="mass_elem_avg_dev_nsm_irena25" src="https://github.com/user-attachments/assets/268ab401-4bff-477d-bfa5-eeaab37560b3" /> </p>
+<img alt="mass_elem_all_trajec_nsm_irena25" src="https://github.com/user-attachments/assets/2c1b31ae-9654-4306-ad0f-da65c550b389" /> <br>
+<img alt="mass_elem_avg_dev_nsm_irena25" src="https://github.com/user-attachments/assets/268ab401-4bff-477d-bfa5-eeaab37560b3" /> </p>
 Figure 4: Nuclei synthesized in the magneto-rotational driven supernova explosions simulated. Figure shows mass fraction as a function of the mass number (orange series, left-hand side plots) and abundance as a function (blue series, right-hand side plots). Average series is the average over all trajectories; Uncertainty band is the standard deviation over all trajectories. 8 trajectories were considered, generated as described above. 
 
 
@@ -44,5 +44,5 @@ Figure 4: Nuclei synthesized in the magneto-rotational driven supernova explosio
 
 <p> Comparison between both simulations <br>
  
-<img alt="Avarages" src="https://github.com/user-attachments/assets/aee1ed18-6aff-4356-aabf-4063ff8114e5" /> <br>
+<img alt="Avarages" src="https://github.com/user-attachments/assets/10ff07a5-7d9a-46e9-8162-20c3d79a43ee" /> <br>
 Comment the figure </p>
