@@ -10,7 +10,7 @@ Figure 1: Nuclei synthesized in the kilonova explosions simulated. Figure shows 
 
 To study the nuclei formed in magneto-rotational driven supernova (MRSN), eight new trajectories (temperature-density profiles) were implemented into WinNet's example. Figures 2 and 3 show the fitting of the data provided by WinNet.
 <p align="center"> <img alt="fit_density_irena25" src="https://github.com/user-attachments/assets/bc0c5038-4add-4de4-b557-3d0290c35630" /> </p>
-Figure 2: Density as a function of time for the example trajectory provided by WinNet (data) fitted by the expression below (fit). After some time, the uncertainty becomes too small and it is not visible in the plot.
+Figure 2: Density, $\rho$, as a function of time for the example trajectory provided by WinNet (data) fitted by the expression below (fit). After some time, the uncertainty becomes too small and it is not visible in the plot.
 
 $$
 \rho(t) = \begin{cases}\rho_0 \mathrm{e}^{t/\tau_\rho} \, & \text{if } t \leq 3\tau_\rho \\
@@ -19,7 +19,7 @@ $$
 $$
 
 <p align="center"> <img alt="fit_temp_irena25" src="https://github.com/user-attachments/assets/91804241-2719-4f0d-ac5a-df4a525a5ced" /> </p>
-Figure 3: Temperature as a function of time for the example trajectory provided by WinNet (data) fitted by the expression below (fit). Altough it is plotted, the uncertainty is too small to be visible in the plot.
+Figure 3: Temperature, $T$, as a function of time for the example trajectory provided by WinNet (data) fitted by the expression below (fit). Altough it is plotted, the uncertainty is too small to be visible in the plot.
 
 $$
 T(t) = 
