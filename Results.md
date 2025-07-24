@@ -24,14 +24,14 @@ T_0 \left( \dfrac{3\tau_T}{\mathrm{e}t} \right)^n, & \text{if } t > 3\tau_T
 $$ 
 
 
+<p> Results for 8 simulations of MRSN:<br>
 
-After running the calculations with these new (8) trajectories, the following plots were obtained.<br>
+
 <img width="574" height="432" alt="log_massfractions_mrsn_irena25" src="https://github.com/user-attachments/files/21417345/log_massfractions_mrsn_irena25.pdf" /> <br>
-images for X vs. A and X vs. Z <br>
+
+image for  X vs. Z <br>
 Comment the figure </p>
 
-
-<p> Results for 8 simulations of MRSN:<p>
 
 
 
