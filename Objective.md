@@ -1,1 +1,0 @@
-We aim to address a long-standing question in nuclear astrophysics: What is the primary astrophysical evironment for the systhesis of heavy nuclei in the universe? Specifically, we probe how heavy elements beyond iron are created via the r-process during neutron-star mergers (NSM) and magnetic-rotational driven supernovae (MRSN).
