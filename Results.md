@@ -15,7 +15,7 @@ To study the nuclei formed in magneto-rotational driven supernova (MRSN), eight 
 Figure 2: Density, $\rho$, as a function of time for the example trajectory provided by WinNet (data) fitted by the expression below (fit). After some time, the uncertainty becomes too small and it is not visible in the plot.
 
 $$
-\rho(t) = \begin{cases}\rho_0 \mathrm{e}^{t/\tau_\rho} \, & \text{if } t \leq 3\tau_\rho \\
+\rho(t) = \begin{cases}\rho_0 \mathrm{e}^{-t/\tau_\rho} \, & \text{if } t \leq 3\tau_\rho \\
 \rho_0 \left( \dfrac{3\tau_\rho}{\mathrm{e}t} \right)^4 \, & \text{if } t > 3\tau_\rho
 \end{cases} \text{ with } \rho_0=10^{8.7\pm0.1} \text{ and } \tau_\rho=0.16\pm0.01 \text{  .}
 $$
@@ -26,7 +26,7 @@ Figure 3: Temperature, $T$, as a function of time for the example trajectory pro
 $$
 T(t) = 
 \begin{cases}
-T_0 \mathrm{e}^{t/\tau_T}, & \text{if } t \leq 3\tau_T \\
+T_0 \mathrm{e}^{-t/\tau_T}, & \text{if } t \leq 3\tau_T \\
 T_0 \left( \dfrac{3\tau_T}{\mathrm{e}t} \right)^{2.5}, & \text{if } t > 3\tau_T
 \end{cases} \text{ with } T_0=10^{41.2\pm0.5} \text{ and } \tau_T=0.28 \pm 0.01 \text{  .}
 $$ 
