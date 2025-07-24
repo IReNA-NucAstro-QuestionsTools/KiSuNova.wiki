@@ -14,4 +14,11 @@ Welcome to the wiki of KiSuNova team! We are a WinNet Team for IReNA Hackathon 2
 
 The overarching goal of this investigation is to deepen our understanding of the origin of matter in the universe, while also shedding light on the complex processes of matter decomposition observed here on Earth.</p>
 
+
+
+
+
+
+<p>--</p>
+
 <p>Last edit: july 24<sup>th</sup> 2025.</p>
