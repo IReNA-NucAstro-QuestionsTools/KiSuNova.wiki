@@ -41,5 +41,5 @@ Figure 4: Nuclei synthesized in the magneto-rotational driven supernova explosio
 
 <p> Comparison between both simulations <br>
  
-<img width="1200" height="500" alt="Avarages" src="https://github.com/user-attachments/assets/aee1ed18-6aff-4356-aabf-4063ff8114e5" /> <br>
+<img alt="Avarages" src="https://github.com/user-attachments/assets/aee1ed18-6aff-4356-aabf-4063ff8114e5" /> <br>
 Comment the figure </p>
