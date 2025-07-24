@@ -1,3 +1,9 @@
+<p> Fitting density and temperature profiles
+
+<img width="574" height="432" alt="Fit_density" src="https://github.com/user-attachments/assets/c30b618d-873b-4830-bb9f-13188f1055fe" />
+
+<img width="554" height="432" alt="Fit_temp" src="https://github.com/user-attachments/assets/01d83054-2b45-4ea7-9afb-6f15022093b3" />
+
 <p>After including the proposed modifitication to the **Neutron Star Merger** (NSM) example from WinNet - neutrino reaction and nuclear heating - the mass fractions of the nuclei produced in this explosive environment were studied. However, there were no main differences between these calculations with the neutrino reactions and nuclear heating on and off. <br>
 <img width="960" height="400" alt="massfractions" src="https://github.com/user-attachments/assets/5405dab7-0787-4495-8f9f-08f230dbf75b" /><br>
 <img width="960" height="400" alt="massfractions_wunc" src="https://github.com/user-attachments/assets/110fab66-8454-4d13-9a2a-58e0a8e0c139" /><br>
