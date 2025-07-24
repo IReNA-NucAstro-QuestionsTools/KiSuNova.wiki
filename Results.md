@@ -1,8 +1,10 @@
 # Neutron Star Mergers
 
 After including the proposed modifitication to the neutron star merger (NSM) example from WinNet - neutrino reaction and nuclear heating - the mass fractions and abundance of the nuclei produced in this explosive environment were studied. However, there were no main differences between these calculations with the neutrino reactions and nuclear heating on and off. 
-<p align="center"> <img alt="mass_elem_all_trajec_nsm_irena25" src="https://github.com/user-attachments/assets/f361fbf4-4a05-48ce-803f-b43f354ac4fb" /><br>
-<img alt="mass_elem_avg_dev_nsm_irena25" src="https://github.com/user-attachments/assets/862954c2-2e5c-445e-9cc5-3779aa762264" />
+<p align="center"> 
+<img alt="mass_elem_all_trajec_nsm_irena25" src="https://github.com/user-attachments/assets/95bd4712-018b-4e8b-82ba-27b8364d4050" />
+<br>
+<img alt="mass_elem_avg_dev_nsm_irena25" src="https://github.com/user-attachments/assets/f797d91d-52f3-4d77-a1f7-502a377fe204" />
 </p>
 Figure 1: Nuclei synthesized in the kilonova explosions simulated. Figure shows mass fraction as a function of the mass number (orange series, left-hand side plots) and abundance as a function (blue series, right-hand side plots). Average series is the average over all trajectories; uncertainty band is the standard deviation over all trajectories. 10 trajectories were considered, provided by WinNet's example. 
 
@@ -30,8 +32,9 @@ T_0 \left( \dfrac{3\tau_T}{\mathrm{e}t} \right)^{2.5}, & \text{if } t > 3\tau_T
 $$ 
 
 To generate the new trajectories, deviations of 0-5% where made to $\tau_T$ and $\tau_\rho$. After generating these, the mass fractions and abundance of the nuclei produced in this explosive environment were studied.
-<p align="center"> <img alt="mass_elem_all_trajec_nsm_irena25" src="https://github.com/user-attachments/assets/b88ee2c2-85a2-478f-a7b5-e8937b52b071" /> <br>
-<img alt="mass_elem_avg_dev_nsm_irena25" src="https://github.com/user-attachments/assets/ffa60b69-5635-4d2c-9615-69a41e52d558" /> </p>
+<p align="center"> 
+<img width="1189" height="489" alt="mass_elem_all_trajec_nsm_irena25" src="https://github.com/user-attachments/assets/2c1b31ae-9654-4306-ad0f-da65c550b389" /> <br>
+<img width="1189" height="489" alt="mass_elem_avg_dev_nsm_irena25" src="https://github.com/user-attachments/assets/268ab401-4bff-477d-bfa5-eeaab37560b3" /> </p>
 Figure 4: Nuclei synthesized in the magneto-rotational driven supernova explosions simulated. Figure shows mass fraction as a function of the mass number (orange series, left-hand side plots) and abundance as a function (blue series, right-hand side plots). Average series is the average over all trajectories; Uncertainty band is the standard deviation over all trajectories. 8 trajectories were considered, generated as described above. 
 
 
