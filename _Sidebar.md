@@ -1,4 +1,4 @@
-## Navigation
+## Pages
 
 - [Home](Home)
 - [Objective](Objective)
