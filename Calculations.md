@@ -1,4 +1,4 @@
-The simulations of nuclear synthesis for NSM and MRSN are performed with [_WinNet_ package](https://github.com/nuc-astro/WinNet). Since simulations with only one trajectory lack statistical meaning, we perform calculations for 10 different trajectories for each astrophysical site. These are then averaged over to obtain reliable information on nuclear synthesis of these systems. For both sites, we also enable the inclusion of nuclear heating and neutrino reactions. 
+The simulations of nuclear synthesis for NSM and MRSN are performed with [_WinNet_ package](https://github.com/nuc-astro/WinNet). Since simulations with only one trajectory lack statistical meaning, we perform calculations for different trajectories in each astrophysical site. These are then averaged over to obtain reliable information on nuclear synthesis of these systems. For both sites, we also enable the inclusion of nuclear heating and neutrino reactions. 
 
 ### Magneto-Rotational Driven Supernova (MRSN)
 - _WinNet_ provides a neutron-rich trajectory of a magneto-rotational driven supernova (35OC-Rs) the directory `Example_MRSN_r_process_obergaulinger.par`. 
