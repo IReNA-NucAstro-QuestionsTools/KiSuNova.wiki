@@ -1,8 +1,13 @@
-<p> Fitting density and temperature profiles
+<p> Fitting density and temperature profiles <p>
 
 <img width="574" height="432" alt="Fit_density" src="https://github.com/user-attachments/assets/c30b618d-873b-4830-bb9f-13188f1055fe" />
 
 <img width="554" height="432" alt="Fit_temp" src="https://github.com/user-attachments/assets/01d83054-2b45-4ea7-9afb-6f15022093b3" />
+
+<p> Results for 8 simulations of MRSN:<p>
+
+[log_massfractions_mrsn_irena25.pdf](https://github.com/user-attachments/files/21417345/log_massfractions_mrsn_irena25.pdf)
+
 
 <p>After including the proposed modifitication to the **Neutron Star Merger** (NSM) example from WinNet - neutrino reaction and nuclear heating - the mass fractions of the nuclei produced in this explosive environment were studied. However, there were no main differences between these calculations with the neutrino reactions and nuclear heating on and off. <br>
 <img width="960" height="400" alt="massfractions" src="https://github.com/user-attachments/assets/5405dab7-0787-4495-8f9f-08f230dbf75b" /><br>
