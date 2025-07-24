@@ -6,7 +6,7 @@ After including the proposed modifitication to the neutron star merger (NSM) exa
 <br>
 <img alt="mass_elem_avg_dev_nsm_irena25" src="https://github.com/user-attachments/assets/f797d91d-52f3-4d77-a1f7-502a377fe204" />
 </p>
-Figure 1: Nuclei synthesized in the kilonova explosions simulated. Figure shows mass fraction as a function of the mass number (orange series, left-hand side plots) and abundance as a function (blue series, right-hand side plots). Average series is the average over all trajectories; uncertainty band is the standard deviation over all trajectories. 10 trajectories were considered, provided by WinNet's example. 
+Figure 1: Nuclei synthesized in the kilonova explosions simulated. Figure shows mass fraction as a function of the mass number (orange series, left-hand side plots) and abundance as a function of the atomic number (blue series, right-hand side plots). Average series is the average over all trajectories; uncertainty band is the standard deviation over all trajectories. 10 trajectories were considered, provided by WinNet's example. 
 
 # Magneto-Rotational Driven Supernova
 
@@ -35,14 +35,14 @@ To generate the new trajectories, deviations of 0-5% where made to $\tau_T$ and 
 <p align="center"> 
 <img alt="mass_elem_all_trajec_nsm_irena25" src="https://github.com/user-attachments/assets/2c1b31ae-9654-4306-ad0f-da65c550b389" /> <br>
 <img alt="mass_elem_avg_dev_nsm_irena25" src="https://github.com/user-attachments/assets/268ab401-4bff-477d-bfa5-eeaab37560b3" /> </p>
-Figure 4: Nuclei synthesized in the magneto-rotational driven supernova explosions simulated. Figure shows mass fraction as a function of the mass number (orange series, left-hand side plots) and abundance as a function (blue series, right-hand side plots). Average series is the average over all trajectories; Uncertainty band is the standard deviation over all trajectories. 8 trajectories were considered, generated as described above. 
+Figure 4: Nuclei synthesized in the magneto-rotational driven supernova explosions simulated. Figure shows mass fraction as a function of the mass number (orange series, left-hand side plots) and abundance as a function of the atomic number (blue series, right-hand side plots). Average series is the average over all trajectories; Uncertainty band is the standard deviation over all trajectories. 8 trajectories were considered, generated as described above. 
 
 
 
 # Comparison
 
 
-<p> Comparison between both simulations <br>
+It is also relevant to plot the mass fractions and abundaces for both NSM and MRSN in order to understand in which astrophysical environments nuclei are produced (see figure 5).
  
-<img alt="Avarages" src="https://github.com/user-attachments/assets/10ff07a5-7d9a-46e9-8162-20c3d79a43ee" /> <br>
-Comment the figure </p>
+<p align="center">  <img alt="Avarages" src="https://github.com/user-attachments/assets/10ff07a5-7d9a-46e9-8162-20c3d79a43ee" /> </p>
+Figure 5: Nuclei synthesized in both the magneto-rotational driven supernova (MRSN) explosions and neutron star mergers (NSM) simulated. Figure shows mass fraction as a function of the mass number (left-hand side plots) and abundance as a function of the atomic number (right-hand side plots). Average series is the average over all trajectories. 8 trajectories were considered for MRSN and 10 for NSM, as described before.  
