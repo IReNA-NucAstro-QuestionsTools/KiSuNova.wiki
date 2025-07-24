@@ -1,4 +1,4 @@
-The simulations of nuclear synthesis for NSM and MRSN are performed with [_WinNet_ package](https://github.com/nuc-astro/WinNet). Since simulations with only one trajectory lack statistical meaning, we perform calculations for different **(PD: multiple)** trajectories in each astrophysical site. These are then averaged over to obtain reliable information on nuclear synthesis of these systems, **PD: constrained by quantified uncertainties**. For both sites, we also enable the inclusion of nuclear heating, **PD: neutrino reactions on nucleons together with current reactions on heavy nuclei**.
+The simulations of nuclear synthesis for NSM and MRSN are performed with [_WinNet_ package](https://github.com/nuc-astro/WinNet). Since simulations with only one trajectory lack statistical meaning, we perform calculations for multiple trajectories in each astrophysical site. These are then averaged over to obtain reliable information on nuclear synthesis of these systems, constrained by quantified uncertainties. For both sites, we also enable the inclusion of nuclear heating and neutrino reactions on nucleons together with current reactions on heavy nuclei.
 
 ### Neutron-Star Merger (NSM)
 - There exist already 10 trajectories from the simulation `Example_NSM_disk_wu`. Thus, we will utilize these parameter files for our simulations. 
@@ -7,7 +7,7 @@ The simulations of nuclear synthesis for NSM and MRSN are performed with [_WinNe
 
 ### Magneto-Rotational Driven Supernova (MRSN)
 - _WinNet_ provides a neutron-rich trajectory of a magneto-rotational driven supernova (35OC-Rs) the directory `Example_MRSN_r_process_obergaulinger.par`. 
-- In order to create multiple trajectories **PD: with density and temperature that evolve in time in a reasonable manner for this dense environment**, we fit the existing temperature and density to functions of time. Then the parameters of these functions are increased/decrease **PD: by a maximal variation of 5%**. 
+- In order to create multiple trajectories, with density and temperature that evolve in time in a reasonable manner for this dense environment, we fit the existing temperature and density to functions of time. Then the parameters of these functions are increased/decrease, by a maximal variation of 5%. 
 - The generated trajectories are then used for new simulations. 
 - For more extensive investigations, we refer to Obergaulinger & Aloy 2017 <a href="#ref1">[3]</a>, Reichert et al. 2021 <a href="#ref1">[4]</a>.
 
