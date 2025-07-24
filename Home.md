@@ -10,6 +10,8 @@ Welcome to the wiki of KiSuNova team! We are a WinNet Team for IReNA Hackathon 2
 
 ## Objective
 
-We aim to address a long-standing question in nuclear astrophysics: What is the primary astrophysical environment for the synthesis of heavy nuclei in the universe? Specifically, we probe how heavy elements beyond iron are created via the r-process during neutron-star mergers (NSM) and magnetic-rotational driven supernovae (MRSN). 
+<p> We aim to address a long-standing question in nuclear astrophysics: *What is the primary astrophysical environment for the synthesis of heavy nuclei in the universe?* Specifically, we investigate how elements heavier than iron are produced through the rapid neutron-capture process (r-process) during astrophysical events such as neutron-star mergers (NSM) and magneto-rotational supernovae (MRSN). <br>
 
-PD: The overarching goal of this investigation is to contribute to our understanding of the origin of matters in the universe, while providing some insights into the richness of matter decomposition here on the earth.
+The overarching goal of this investigation is to deepen our understanding of the origin of matter in the universe, while also shedding light on the complex processes of matter decomposition observed here on Earth.</p>
+
+<p>Last edit: july 24<sup>th</sup> 2025.</p>
