@@ -4,7 +4,7 @@ The simulations of nuclear synthesis for NSM and MRSN are performed with [_WinNe
 - _WinNet_ provides a neutron-rich trajectory of a magneto-rotational driven supernova (35OC-Rs) the directory `Example_MRSN_r_process_obergaulinger.par`. 
 - In order to create multiple trajectories that are reasonable for this environment, we fit the temperature and density to functions of time. Then the parameters of these functions are increased/decrease between 1-5%. 
 - We will utilize _analytic_ mode in _WinNet_ for thermodynamic conditions to pass in directly the parameters for time dependence of temperatures and densities. 
-- Literature: Obergaulinger & Aloy 2017 <sup>[1]</sup>, Reichert et al. 2021 <sup>[2]</sup>.
+- Literature: Obergaulinger & Aloy 2017 [1], Reichert et al. 2021 <sup>[2]</sup>.
 
 ### Neutron-Star Merger (NSM)
 - There exist already 10 trajectories from the simulation `Example_NSM_disk_wu`. Thus we will utilize these parameter files for our simulations. 
@@ -15,7 +15,7 @@ The simulations of nuclear synthesis for NSM and MRSN are performed with [_WinNe
 --
 
 
- <sup>[1]</sup> M. Obergaulinger, M. Á. Aloy. [_Protomagnetar and black hole formation in high-mass stars_](https://academic.oup.com/mnrasl/article/469/1/L43/3095994). Monthly Notices of the Royal Astronomical Society: Letters, Volume 469, Issue 1. July 2017. Pages L43–L47. <br>
+[1] M. Obergaulinger, M. Á. Aloy. [_Protomagnetar and black hole formation in high-mass stars_](https://academic.oup.com/mnrasl/article/469/1/L43/3095994). Monthly Notices of the Royal Astronomical Society: Letters, Volume 469, Issue 1. July 2017. Pages L43–L47. <br>
 <sup>[2]</sup> M Reichert, M Obergaulinger, M Eichler, M Á Aloy, A Arcones. [_Nucleosynthesis in magneto-rotational supernovae_](https://academic.oup.com/mnras/article/501/4/5733/6070641). Monthly Notices of the Royal Astronomical Society, Volume 501, Issue 4. March 2021. Pages 5733–5745. <br>
 <sup> 3 </sup> Meng-Ru Wu, Rodrigo Fernández, Gabriel Martínez-Pinedo, Brian D. Metzger. [_Production of the entire range of r-process nuclides by black hole accretion disc outflows from neutron star mergers_](https://academic.oup.com/mnras/article/463/3/2323/2646574). Monthly Notices of the Royal Astronomical Society, Volume 463, Issue 3. December 2016. Pages 2323–2334. <br>
 <sup> 4 </sup> Jonas Lippuner, Rodrigo Fernández, Luke F. Roberts, Francois Foucart, Daniel Kasen, Brian D. Metzger, Christian D. Ott. [_Signatures of hypermassive neutron star lifetimes on r-process nucleosynthesis in the disc ejecta from neutron star mergers_](https://academic.oup.com/mnras/article/472/1/904/4079802). Monthly Notices of the Royal Astronomical Society, Volume 472, Issue 1. November 2017. Pages 904–918. 
