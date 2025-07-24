@@ -17,7 +17,7 @@ Figure 2: Density, $\rho$, as a function of time for the example trajectory prov
 $$
 \rho(t) = \begin{cases}\rho_0 \mathrm{e}^{t/\tau_\rho} \, & \text{if } t \leq 3\tau_\rho \\
 \rho_0 \left( \dfrac{3\tau_\rho}{\mathrm{e}t} \right)^4 \, & \text{if } t > 3\tau_\rho
-\end{cases} \text{ with } \rho_0=10^{8.74\pm0.14} \text{ and } \tau_\rho=0.16\pm0.01 \text{  .}
+\end{cases} \text{ with } \rho_0=10^{8.7\pm0.1} \text{ and } \tau_\rho=0.16\pm0.01 \text{  .}
 $$
 
 <p align="center"> <img alt="fit_temp_irena25" src="https://github.com/user-attachments/assets/91804241-2719-4f0d-ac5a-df4a525a5ced" /> </p>
