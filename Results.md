@@ -6,8 +6,7 @@
 
 <p> Results for 8 simulations of MRSN:<p>
 
-[log_massfractions_mrsn_irena25.pdf](https://github.com/user-attachments/files/21417345/log_massfractions_mrsn_irena25.pdf)
-
+<img width="574" height="432" alt="log_massfractions_mrsn_irena25" src="https://github.com/user-attachments/files/21417345/log_massfractions_mrsn_irena25.pdf" />
 
 <p>After including the proposed modifitication to the **Neutron Star Merger** (NSM) example from WinNet - neutrino reaction and nuclear heating - the mass fractions of the nuclei produced in this explosive environment were studied. However, there were no main differences between these calculations with the neutrino reactions and nuclear heating on and off. <br>
 <img width="960" height="400" alt="massfractions" src="https://github.com/user-attachments/assets/5405dab7-0787-4495-8f9f-08f230dbf75b" /><br>
