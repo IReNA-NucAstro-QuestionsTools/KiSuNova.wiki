@@ -3,11 +3,11 @@
 <p>After including the proposed modifitication to the neutron star merger (NSM) example from WinNet - neutrino reaction and nuclear heating - the mass fractions of the nuclei produced in this explosive environment were studied. However, there were no main differences between these calculations with the neutrino reactions and nuclear heating on and off. <br>
 <img width="960" height="400" alt="massfractions" src="https://github.com/user-attachments/assets/5405dab7-0787-4495-8f9f-08f230dbf75b" /><br>
 <img width="960" height="400" alt="massfractions_wunc" src="https://github.com/user-attachments/assets/110fab66-8454-4d13-9a2a-58e0a8e0c139" /><br>
-Note that Z=43 (technetium, Tc) and Z=61 (promethium, Pm) are not formed in kilonova explosions, according to these calulations. Having X(Z=43)=0 makes sense because technetium is a synthetic element. </p>
+Ten different trajectories already provided by the WinNet example were considered. Note that Z=43 (technetium, Tc) and Z=61 (promethium, Pm) are not formed in kilonova explosions, according to these calulations. Having X(Z=43)=0 makes sense because technetium is a synthetic element. </p>
 
 # Magneto-Rotational Driven Supernova
 
-<p>To study the nuclei formed in magneto-rotational driven supernova (MRSN), new trajectories (temperature-density profiles) were implemented into WinNet's example. Next you can see the plots with the fitting of the data provided in WinNet. <br>
+<p>To study the nuclei formed in magneto-rotational driven supernova (MRSN), eight new trajectories (temperature-density profiles) were implemented into WinNet's example. Next you can see the plots with the fitting of the data provided in WinNet. <br>
 <img width="574" height="432" alt="fit_density_irena25" src="https://github.com/user-attachments/files/21418148/fit_density_irena25.pdf" /><br>
 
 $$
@@ -22,21 +22,15 @@ $$
 T(t) = 
 \begin{cases}
 T_0 \mathrm{e}^{t/\tau_T}, & \text{if } t \leq 3\tau_T \\
-T_0 \left( \dfrac{3\tau_T}{\mathrm{e}t} \right)^n, & \text{if } t > 3\tau_T
-\end{cases} \text{ with } T_0=10^{41.2\pm0.5} \text{ and } \tau_T=0.28 \pm 0.00
+T_0 \left( \dfrac{3\tau_T}{\mathrm{e}t} \right)^{2.5}, & \text{if } t > 3\tau_T
+\end{cases} \text{ with } T_0=10^{41.2\pm0.5} \text{ and } \tau_T=0.28 \pm 0.01
 $$ 
-
-
-<p> Results for 8 simulations of MRSN:<br>
 
 
 <img width="574" height="432" alt="log_massfractions_mrsn_irena25" src="https://github.com/user-attachments/files/21417345/log_massfractions_mrsn_irena25.pdf" /> <br>
 
 image for  X vs. Z <br>
 Comment the figure </p>
-
-
-
 
 
 <p> Comparison between both simulations <br>
