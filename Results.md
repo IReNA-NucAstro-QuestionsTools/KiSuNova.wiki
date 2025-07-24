@@ -47,4 +47,4 @@ It is also relevant to plot the mass fractions and abundaces for both NSM and MR
 <p align="center">   
 <img alt="Avarages" src="https://github.com/user-attachments/assets/9250a7cb-a4ed-44c2-98f5-50e35d8330bf" />
 </p>
-Figure 5: Nuclei synthesized in both the magneto-rotational driven supernova (MRSN) explosions and neutron star mergers (NSM) simulated. Figure shows mass fraction as a function of the mass number (left-hand side plots) and abundance as a function of the atomic number (right-hand side plots). Average series is the average over all trajectories. 8 trajectories were considered for MRSN and 10 for NSM, as described before.  
+Figure 5: Nuclei synthesized in both the neutron star mergers (NSM) and magneto-rotational driven supernova (MRSN) explosions simulated. Figure shows mass fraction as a function of the mass number (left-hand side plots) and abundance as a function of the atomic number (right-hand side plots). Average series is the average over all trajectories. 8 trajectories were considered for MRSN and 10 for NSM, as described before.  
