@@ -10,9 +10,9 @@ Comment the figure </p>
 
 <p> Fitting density and temperature profiles <p>
 
-<img width="574" height="432" alt="Fit_density" src="https://github.com/user-attachments/assets/c30b618d-873b-4830-bb9f-13188f1055fe" />
+<img width="574" height="432" alt="fit_density_irena25" src="https://github.com/user-attachments/files/21418148/fit_density_irena25.pdf" />
 
-<img width="554" height="432" alt="Fit_temp" src="https://github.com/user-attachments/assets/01d83054-2b45-4ea7-9afb-6f15022093b3" />
+<img width="574" height="432" alt="fit_temp_irena25" src="https://github.com/user-attachments/files/21418154/fit_temp_irena25.pdf" />
 
 <p> Results for 8 simulations of MRSN:<p>
 
