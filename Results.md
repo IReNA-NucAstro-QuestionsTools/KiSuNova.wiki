@@ -68,7 +68,7 @@ Another feature worth mentioning from our simulations is that elements Z = 43 (t
 --
 
 
-<a name="ref1"></a> [5] 
+<a name="ref1"></a> [5] Kuske, Jan. _Impact of Astrophysical and Nuclear Uncertainties on Nucleosynthesis in Neutron Star Mergers_. 2022. Master Thesis – Physics Department, Institute of Nuclear Physics, Theoretical Astrophysics, Technische Universität Darmstadt, Darmstadt, 2022.
 
 
 <a name="ref1"></a> [6] Kasen, Daniel, et al. [_Origin of the heavy elements in binary neutron-star mergers from a gravitational-wave event_](https://www.nature.com/articles/nature24453). Nature 551.7678 (2017): 80-84.
