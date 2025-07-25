@@ -63,14 +63,14 @@ Currently, the physics community agrees that heavy nuclei, such as lanthanides a
 Another feature worth mentioning from our simulations is that elements Z = 43 (technetium, Tc) and Z = 61 (promethium, Pm) are absent in both the astrophysical environments studied. It might be an interesting question from both theoretical and experimental points of view to investigate the justification behind this observation. Nevertheless, we would like to suggest these have low abundances due to the fact there are no stable isotopes for both these elements.
 
 
-# Neutron Mass Fraction
+# Free Neutron Mass Fraction
 
 
 <p align="center">   
  <img width="640" height="480" alt="TimevsY_good" src="https://github.com/user-attachments/assets/86de8e73-72e0-48ea-acdf-2b5d75a810e9" /> </p>
+Figure <a name="ref7"></a>7:
 
-
-
+As the neutron capture reaction rates (n,\gamma) plays an important role on the r-process, it is possible to correlate the mass fraction of neutrons available with the ability to produce heavier nuclei. Hence, as we are studying two different astrophysical sited which are pointed out as locals of heavy nuclei production via r-process, we compared the time evolution of Y_e, it means the free neutron mass fraction, in both sites (Figure <a href="#ref7">[7]</a> .As we use several trajectories for both NSM and MRSN, the  shaded zone of 
 
 --
 
