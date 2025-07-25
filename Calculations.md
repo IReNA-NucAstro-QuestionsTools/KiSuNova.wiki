@@ -1,6 +1,6 @@
 The simulations of nuclear synthesis for NSM and MRSN are performed with [_WinNet_ package](https://github.com/nuc-astro/WinNet). Since simulations with only one trajectory lack statistical meaning, we perform calculations for multiple trajectories in each astrophysical site. These are then averaged over to obtain reliable information on nuclear synthesis of these systems, constrained by quantified uncertainties. For both sites, we also enable the inclusion of nuclear heating and neutrino reactions on nucleons together with current reactions on heavy nuclei.
 
-### Neutron-Star Merger (NSM)
+### Neutron Star Merger (NSM)
 - There exist already 10 trajectories from the simulation `Example_NSM_disk_wu`. Thus, we utilize these parameter files for our simulations. 
 - However, the example did not turn on neutrino reaction, so we turn on this option together with nuclear heating as stated above.
 - For more extensive investigations, we refer to Wu et al. 2016 <a href="#ref1">[1]</a>, Lippuner et al. 2017 <a href="#ref1">[2]</a>.
