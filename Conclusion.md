@@ -1,8 +1,6 @@
 <p>  <img alt="Avarages2" src="https://github.com/user-attachments/assets/95cd2bd6-fc75-41a1-a21f-9eda818e7886" /> <br>
 Figure 5: Nuclei synthesized in both the neutron star mergers (NSM) and magneto-rotational driven supernova (MRSN) explosions simulated. Figure shows mass fraction as a function of the mass number (left-hand side plots) and abundance as a function of the atomic number (right-hand side plots). Average series is the average over all trajectories. 8 trajectories were considered for MRSN and 10 for NSM.</p>
 
-Now conclusion:
-
 In this hackathon project, we have carried out multiple simulations in two explosive astrophysical processes, neutron star mergers (NSM) with 10 trajectories and magneto-rotational driven supernovae (MRSN) with 8 trajectories, using the _WinNet_ package. The trajectories for NSM are taken from an example in the package, while those for MRSN are generated from time dependence of density and temperature fitted to data from _WinNet_.
 
 Summary for NSM:
