@@ -53,6 +53,10 @@ As our probe is centered on understanding the origin of matters in the universe,
 <p align="center">   
 <img alt="Avarages" src="https://github.com/user-attachments/assets/9250a7cb-a4ed-44c2-98f5-50e35d8330bf" />
 </p>
-Figure <a name="ref5"></a>5: Nuclei synthesized in both the neutron star mergers (NSM, green series) and magneto-rotational driven supernova (MRSN) explosion simulations. The figure illustrates mass fraction as a function of the mass number (left-hand side plots, purple series) and abundance as a function of the atomic number (right-hand side plots). The lines shown are the average over all trajectories. 8 trajectories are considered for MRSN and 10 for NSM, as described before.  
 
-Make the analysis here...
+Figure <a name="ref5"></a>5: Nuclei synthesized in both the neutron star mergers (NSM, green series) and magneto-rotational driven supernova (MRSN) explosion simulations. The figure illustrates mass fraction as a function of the mass number (left-hand side plots, purple series) and abundance as a function of the atomic number (right-hand side plots). The lines shown are the average over all trajectories. 8 trajectories are considered for MRSN and 10 for NSM, as described before. 
+
+
+Currently, the physics community agrees that heavy nuclei, such as lanthanides and actinides, are primarily produced in neutron star mergers [Kasen, et al. _Origin of the heavy elements in binary neutron-star mergers from a gravitational-wave event._ Nature 551.7678 (2017): 80-84.]. The results in this work (figure 5) are in accordance with this, since it is evident that neutron star mergers (NSM) produce heavier nuclei. Key features of Z = 90 and 92 (thorium and uranium) are found in the NSM calculations, whereas they are not synthesized in MRSN explosion.
+
+Another feature worth mentioning from our simulations is that elements Z = 43 (technetium, Tc) and Z = 61 (promethium, Pm) are absent in both the astrophysical environments studied. It might be an interesting question from both theoretical and experimental points of view to investigate the justification behind this observation. Nevertheless, we would like to suggest these have low abundances due to the fact there are no stable isotopes for both these elements.
