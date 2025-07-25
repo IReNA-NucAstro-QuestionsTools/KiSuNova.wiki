@@ -15,7 +15,7 @@ We also study the effect of the inclusion of neutrino reactions in our simulatio
 
 # Magneto-Rotational Driven Supernova
 
-To study the nuclei formed via the r-process in MRSN, eight new trajectories (temperature-density profiles) are implemented based on the _WinNet_ example. Figures <a href="#ref2">(2)</a> and <a href="#ref3">(3)</a> show the fitting of the data provided by _WinNet_.
+To study the nuclei formed via the r-process in MRSN, eight new trajectories (temperature-density profiles) are implemented based on the _WinNet_ example. Figures <a href="#ref2">(2)</a> and <a href="#ref3">(3)</a> show the fitting of the data provided by _WinNet_: the data was fitted with the expressions suggested in <a href="#ref1">[5]</a>.
 <p align="center"> <img alt="fit_density_irena25" src="https://github.com/user-attachments/assets/bc0c5038-4add-4de4-b557-3d0290c35630" /> </p>
 
 Figure <a name="ref2"></a>2: Density, $\rho$, as a function of time for the example trajectory provided by _WinNet_ fitted to the expression below. After some time, the uncertainty becomes too small and it is not visible in the plot.
@@ -57,6 +57,13 @@ As our probe is centered on understanding the origin of matters in the universe,
 Figure <a name="ref5"></a>5: Nuclei synthesized in both the neutron star mergers (NSM, green series) and magneto-rotational driven supernova (MRSN) explosion simulations. The figure illustrates mass fraction as a function of the mass number (left-hand side plots, purple series) and abundance as a function of the atomic number (right-hand side plots). The lines shown are the average over all trajectories. 8 trajectories are considered for MRSN and 10 for NSM, as described before. 
 
 
-Currently, the physics community agrees that heavy nuclei, such as lanthanides and actinides, are primarily produced in neutron star mergers [Kasen, et al. _Origin of the heavy elements in binary neutron-star mergers from a gravitational-wave event._ Nature 551.7678 (2017): 80-84.]. The results in this work (figure 5) are in accordance with this, since it is evident that neutron star mergers (NSM) produce heavier nuclei. Key features of Z = 90 and 92 (thorium and uranium) are found in the NSM calculations, whereas they are not synthesized in MRSN explosion.
+Currently, the physics community agrees that heavy nuclei, such as lanthanides and actinides, are primarily produced in neutron star mergers <a href="#ref1">[6]</a>. The results in this work (figure 5) are in accordance with this, since it is evident that neutron star mergers (NSM) produce heavier nuclei. Key features of Z = 90 and 92 (thorium and uranium) are found in the NSM calculations, whereas they are not synthesized in MRSN explosion.
 
 Another feature worth mentioning from our simulations is that elements Z = 43 (technetium, Tc) and Z = 61 (promethium, Pm) are absent in both the astrophysical environments studied. It might be an interesting question from both theoretical and experimental points of view to investigate the justification behind this observation. Nevertheless, we would like to suggest these have low abundances due to the fact there are no stable isotopes for both these elements.
+
+
+
+
+--
+<a name="ref1"></a> [5] 
+<a name="ref1"></a> [6] Kasen, Daniel, et al. "Origin of the heavy elements in binary neutron-star mergers from a gravitational-wave event." Nature 551.7678 (2017): 80-84.
