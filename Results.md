@@ -70,7 +70,9 @@ Another feature worth mentioning from our simulations is that elements Z = 43 (t
  <img width="640" height="480" alt="TimevsY_good" src="https://github.com/user-attachments/assets/86de8e73-72e0-48ea-acdf-2b5d75a810e9" /> </p>
 Figure <a name="ref7"></a>6: </p>
 
-As the neutron capture reaction rates (n,\gamma) plays an important role on the r-process, it is possible to correlate the mass fraction of neutrons available with the ability to produce heavier nuclei. Hence, as we are studying two different astrophysical sited which are pointed out as locals of heavy nuclei production via r-process, we compared the time evolution of Y_e, it means the free neutron mass fraction, in both sites (figure <a href="#ref7">[6]</a> .As we use several trajectories for both NSM and MRSN, the  shaded zone of 
+Figure <a name="ref7"></a>6: Time evolution of the free neutron mass fraction for both neutron star mergers (NSM) and magneto-rotational driven supernova (MRSN). The data presented consists of the difference between the larger and smaller
+
+As the neutron capture reaction rates (n,$\gamma$) plays an important role on the r-process, it is possible to correlate the mass fraction of neutrons available with the ability to produce heavier nuclei. Hence, as we are studying two different astrophysical sited which are pointed out as locals of heavy nuclei production via r-process, we compared the time evolution of Y$_n$, it means the free neutron mass fraction, in both sites (figure <a href="#ref7">[6]</a> .As we use several trajectories for both NSM and MRSN, the  shaded zone of 
 
 --
 
