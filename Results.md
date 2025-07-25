@@ -6,6 +6,7 @@ After including the proposed modification to the NSM example from _WinNet_ - neu
 <br>
 <img alt="mass_elem_avg_dev_nsm_irena25" src="https://github.com/user-attachments/assets/f797d91d-52f3-4d77-a1f7-502a377fe204" />
 </p>
+
 Figure <a name="ref1"></a>1: Nuclei synthesized in the kilonova explosion simulations. Figure shows mass fraction as a function of the mass number (orange series, left-hand side plots) and abundance as a function of the atomic number (blue series, right-hand side plots). Average series is the average over all trajectories; uncertainty band is the standard deviation over all trajectories. 10 trajectories are taken into account, provided by WinNet's example. 
 
 From Figure <a href="#ref1">(1)</a> one can observe that the majority of nuclei formed in NSM have a mass number between 50 and 200 and atomic number between 20 and 80. It is relevant to note the presence of uranium and thorium features in NSM. There is also another key feature that is related to the absence of Z = 43 (technetium, Tc) and Z = 61 (promethium, Pm).
