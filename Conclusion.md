@@ -3,11 +3,11 @@ Figure 5: Nuclei synthesized in both the neutron star mergers (NSM) and magneto-
 
 In this hackathon project, we have carried out multiple simulations in two explosive astrophysical processes, neutron star mergers (NSM) with 10 trajectories and magneto-rotational driven supernovae (MRSN) with 8 trajectories, using the _WinNet_ package. The trajectories for NSM are taken from an example in the package, while those for MRSN are generated from varying the time dependence of density and temperature fitted to data from _WinNet_.
 
-One can summarize the results for MRSN by stating that most nuclei synthesized here have a atomic number lower than 80, and no actinides are being synthesized. 
+One can summarize the results for MRSN by stating that most nuclei synthesized at this site have an atomic number lower than 80, and no actinides are being synthesized. 
 
-Regarding NSM, one can claim that these grasp key features such as the synthesis of lanthanides.
+Regarding NSM, we suggest that this astrophysical site possesses the capability of making lanthanides and actinides.
 
-When comparing the two environments, we have found that NSM is capable of synthesizing superheavy neutron-rich elements, some of which are not reached by MRSN. Similarly, the remains of MRSN explosion subsume light to medium-mass nuclei, which are not remnants after the merger of two neutron stars. 
+In short, when comparing the two environments, we have found that NSM environment is suitable for the synthesis of superheavy neutron-rich elements, some of which are not reached by MRSN. Similarly, the remains of MRSN explosion subsume light to medium-mass nuclei, which are not remnants after the merger of two neutron stars. 
 
 ### Data availability
 
