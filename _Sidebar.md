@@ -12,7 +12,7 @@
   - [Neutron Star Mergers](Results#neutron-star-mergers)
   - [Magneto-Rotational Driven Supernova](Results#magneto-rotational-driven-supernova)
   - [Comparison](Results#comparison)
-  - [Neutron Mass Fraction](Results#neutron-mass-fraction)
+  - [Free Neutron Mass Fraction](Results#free-neutron-mass-fraction)
 
 - [Conclusion](Conclusion)
   - [Data availability](Conclusion#data-availability)
