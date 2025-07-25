@@ -12,6 +12,7 @@
   - [Neutron Star Mergers](Results#neutron-star-mergers)
   - [Magneto-Rotational Driven Supernova](Results#magneto-rotational-driven-supernova)
   - [Comparison](Results#comparison)
+  - [Neutron abundance](Results#neutron-abundace)
 
 - [Conclusion](Conclusion)
   - [Data availability](Conclusion#data-availability)
