@@ -5,8 +5,8 @@
   - [Objective](Home#objective)
 
 - [Calculations](Calculations)
-  - [Neutron-Star Merger (NSM)](Calculations#neutron-star-merger-nsm)
-  - [Magneto-Rotational Driven Supernova (MRSN)](Calculations#magneto-rotational-driven-supernova-mrsn)
+  - [Neutron-Star Merger](Calculations#neutron-star-merger-nsm)
+  - [Magneto-Rotational Driven Supernova](Calculations#magneto-rotational-driven-supernova-mrsn)
 
 - [Results](Results)
   - [Neutron Star Mergers](Results#neutron-star-mergers)
