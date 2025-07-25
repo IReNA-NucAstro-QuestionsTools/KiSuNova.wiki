@@ -1,6 +1,6 @@
 # Neutron Star Mergers
 
-After including the proposed modification to the NSM example from _WinNet_ - neutrino reactions on nucleons and heavy nuclei - the mass fractions of all isotopes and the abundances of elements produced in this explosive environment are examined, see Figure <a href="#ref1">(1)</a>. In total, 285129 reactions occur after the merge, among which are 206570 neutrino reactions on nuclei.
+After including the proposed modification to the NSM example from _WinNet_ - neutrino reactions on nucleons and heavy nuclei - the mass fractions of all isotopes and the abundances of elements produced in this explosive environment are examined, see figure <a href="#ref1">(1)</a>. In total, 285129 reactions occur after the merge, among which are 206570 neutrino reactions on nuclei.
 <p align="center"> 
 <img alt="mass_elem_all_trajec_nsm_irena25" src="https://github.com/user-attachments/assets/95bd4712-018b-4e8b-82ba-27b8364d4050" />
 <br>
@@ -9,7 +9,7 @@ After including the proposed modification to the NSM example from _WinNet_ - neu
 
 Figure <a name="ref1"></a>1: Nuclei synthesized in the kilonova explosion simulations. Figure shows mass fraction as a function of the mass number (orange series, left-hand side plots) and abundance as a function of the atomic number (blue series, right-hand side plots). Average series is the average over all trajectories; uncertainty band is the standard deviation over all trajectories. 10 trajectories are taken into account, provided by WinNet's example. 
 
-From Figure <a href="#ref1">(1)</a> one can observe that the majority of nuclei formed in NSM have a mass number between 50 and 200 and atomic number between 20 and 80. A notable feature worth pointing out is the presence of uranium and thorium features in NSM. There is also another key feature that is related to the absence of Z = 43 (technetium, Tc) and Z = 61 (promethium, Pm). We will discuss this matter later in this section.
+From figure <a href="#ref1">(1)</a> one can observe that the majority of nuclei formed in NSM have a mass number between 50 and 200 and atomic number between 20 and 80. A notable feature worth pointing out is the presence of uranium and thorium features in NSM. There is also another key feature that is related to the absence of Z = 43 (technetium, Tc) and Z = 61 (promethium, Pm). We will discuss this matter later in this section.
 
 We also study the effect of the inclusion of neutrino reactions in our simulation compared with the original _WinNet_ example. The results indicate that there are no significant differences between calculations with and without the neutrino reactions. Moreover, the simulations take much longer time, thus we recommend carefully considering what to include in simulations to balance between spending computational resources and learning new knowledge. 
 
@@ -45,20 +45,20 @@ To generate the new trajectories, we vary both $\tau_T$ and $\tau_\rho$ by a max
 
 Figure <a name="ref4"></a>4: Nuclei synthesized in our simulations of the magneto-rotational driven supernova explosion. Figure shows mass fraction as a function of the mass number (orange series, left-hand side plots) and abundance as a function of the atomic number (blue series, right-hand side plots). Average series is the average over all trajectories; Uncertainty band is the standard deviation over all trajectories. In total, 8 trajectories are considered, generated as described above. 
 
-From Figure [(4)](https://github.com/IReNA-NucAstro-QuestionsTools/KiSuNova/wiki/Results#ref4) one can observe that the majority of nuclei formed in MRSN have a mass number between 10 and 200 and atomic number between 8 and 80. It is relevant to note the absence of actinides in MRSN. Similarly to NSM, there is also another key feature that is related to the absence of Z = 43 (technetium, Tc) and Z = 61 (promethium, Pm).
+From figure [(4)](https://github.com/IReNA-NucAstro-QuestionsTools/KiSuNova/wiki/Results#ref4) one can observe that the majority of nuclei formed in MRSN have a mass number between 10 and 200 and atomic number between 8 and 80. It is relevant to note the absence of actinides in MRSN. Similarly to NSM, there is also another key feature that is related to the absence of Z = 43 (technetium, Tc) and Z = 61 (promethium, Pm).
 
 # Comparison
 
-As our probe is centered on understanding the origin of matters in the universe, we also compare the mass fractions and element abundances for both NSM and MRSN in order to understand in which astrophysical environments light and heavy nuclei are produced, see Figure <a href="#ref5">(5)</a>.
+As our probe is centered on understanding the origin of matters in the universe, we also compare the mass fractions and element abundances for both NSM and MRSN in order to understand in which astrophysical environments light and heavy nuclei are produced, see figure <a href="#ref5">(5)</a>.
  
 <p align="center">   
 <img alt="Avarages" src="https://github.com/user-attachments/assets/9250a7cb-a4ed-44c2-98f5-50e35d8330bf" />
 </p>
 
-Figure <a name="ref5"></a>5: Nuclei synthesized in both the neutron star mergers (NSM, green series) and magneto-rotational driven supernova (MRSN) explosion simulations. The figure illustrates mass fraction as a function of the mass number (left-hand side plots, purple series) and abundance as a function of the atomic number (right-hand side plots). The lines shown are the average over all trajectories. 8 trajectories are considered for MRSN and 10 for NSM, as described before. 
+Figure <a name="ref5"></a>5: Nuclei synthesized in both the neutron star mergers (NSM, green series) and magneto-rotational driven supernova (MRSN, purple series) explosion simulations. The figure illustrates mass fraction as a function of the mass number (left-hand side plot) and abundance as a function of the atomic number (right-hand side plot). The lines shown are the average over all trajectories. 8 trajectories are considered for MRSN and 10 for NSM, as described before. 
 
 
-Currently, the physics community agrees that heavy nuclei, such as lanthanides and actinides, are primarily produced in neutron star mergers <a href="#ref6">[6]</a>. The results in this work (figure 5) are in accordance with this, since it is evident that neutron star mergers (NSM) produce heavier nuclei. Key features of Z = 90 and 92 (thorium and uranium) are found in the NSM calculations, whereas they are not synthesized in MRSN explosion.
+Currently, the consensus in the physical community is that heavy nuclei, such as lanthanides and actinides, are primarily produced in neutron star mergers <a href="#ref6">[6]</a>. The results in this work (figure <a href="#ref6">(5)</a>) are in accordance with this, since it is evident that neutron star mergers (NSM) produce heavier nuclei. Key features of Z = 90 and 92 (thorium and uranium) are found in the NSM calculations, whereas they are not synthesized in MRSN explosion.
 
 Another feature worth mentioning from our simulations is that elements Z = 43 (technetium, Tc) and Z = 61 (promethium, Pm) are absent in both the astrophysical environments studied. It might be an interesting question from both theoretical and experimental points of view to investigate the justification behind this observation. Nevertheless, we would like to suggest these have low abundances due to the fact there are no stable isotopes for both these elements.
 
@@ -68,9 +68,9 @@ Another feature worth mentioning from our simulations is that elements Z = 43 (t
 
 <p align="center">   
  <img width="640" height="480" alt="TimevsY_good" src="https://github.com/user-attachments/assets/86de8e73-72e0-48ea-acdf-2b5d75a810e9" /> </p>
-Figure <a name="ref7"></a>7:
+Figure <a name="ref7"></a>6: </p>
 
-As the neutron capture reaction rates (n,\gamma) plays an important role on the r-process, it is possible to correlate the mass fraction of neutrons available with the ability to produce heavier nuclei. Hence, as we are studying two different astrophysical sited which are pointed out as locals of heavy nuclei production via r-process, we compared the time evolution of Y_e, it means the free neutron mass fraction, in both sites (Figure <a href="#ref7">[7]</a> .As we use several trajectories for both NSM and MRSN, the  shaded zone of 
+As the neutron capture reaction rates (n,\gamma) plays an important role on the r-process, it is possible to correlate the mass fraction of neutrons available with the ability to produce heavier nuclei. Hence, as we are studying two different astrophysical sited which are pointed out as locals of heavy nuclei production via r-process, we compared the time evolution of Y_e, it means the free neutron mass fraction, in both sites (figure <a href="#ref7">[6]</a> .As we use several trajectories for both NSM and MRSN, the  shaded zone of 
 
 --
 
