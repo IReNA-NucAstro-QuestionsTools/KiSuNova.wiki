@@ -23,7 +23,7 @@ Figure <a name="ref2"></a>2: Density, $\rho$, as a function of time for the exam
 $$
 \rho(t) = \begin{cases}\rho_0 \mathrm{e}^{-t/\tau_\rho} \, & \text{if } t \leq 3\tau_\rho \\
 \rho_0 \left( \dfrac{3\tau_\rho}{\mathrm{e}t} \right)^4 \, & \text{if } t > 3\tau_\rho
-\end{cases} \text{ with } \rho_0=10^{8.7\pm0.1} \text{g/cm\textsuperscript{3} and } \tau_\rho=0.16\pm0.01 \text{s  .}
+\end{cases} \text{ with } \rho_0=10^{8.7\pm0.1} \text{g/cm}^3 \text{ and } \tau_\rho=(0.16\pm0.01) \text{s  .}
 $$
 
 <p align="center"> <img alt="fit_temp_irena25" src="https://github.com/user-attachments/assets/91804241-2719-4f0d-ac5a-df4a525a5ced" /> </p>
@@ -35,7 +35,7 @@ T(t) =
 \begin{cases}
 T_0 \mathrm{e}^{-t/\tau_T}, & \text{if } t \leq 3\tau_T \\
 T_0 \left( \dfrac{3\tau_T}{\mathrm{e}t} \right)^{2.5}, & \text{if } t > 3\tau_T
-\end{cases} \text{ with } T_0={41.2\pm0.5} \text{GK and } \tau_T=0.28 \pm 0.01 \text{s  .}
+\end{cases} \text{ with } T_0=(41.2\pm0.5) \text{GK and } \tau_T=(0.28 \pm 0.01) \text{s  .}
 $$ 
 
 To generate the new trajectories, we vary both $\tau_T$ and $\tau_\rho$ by a maximal amount of $\pm 5$ % on their original values. After generating these, the mass fractions and abundance of the nuclei produced in this explosive environment are studied.
