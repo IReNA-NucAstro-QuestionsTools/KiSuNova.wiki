@@ -63,6 +63,13 @@ Currently, the physics community agrees that heavy nuclei, such as lanthanides a
 Another feature worth mentioning from our simulations is that elements Z = 43 (technetium, Tc) and Z = 61 (promethium, Pm) are absent in both the astrophysical environments studied. It might be an interesting question from both theoretical and experimental points of view to investigate the justification behind this observation. Nevertheless, we would like to suggest these have low abundances due to the fact there are no stable isotopes for both these elements.
 
 
+# Neutron abundance
+
+
+
+
+
+
 --
 
 
