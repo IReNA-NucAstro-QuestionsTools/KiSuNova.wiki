@@ -1,6 +1,6 @@
 # Neutron Star Mergers
 
-After including the proposed modification to the NSM example from _WinNet_ - neutrino reactions PD: on nucleons and heavy nuclei - the mass fractions PD: of all isotopes and the abundances of elements produced in this explosive environment are examined, see Fig. <a href="#ref1">(1)</a>. In total, 285129 reactions occur after the merge, among which are 206570 neutrino reactions on nuclei.
+After including the proposed modification to the NSM example from _WinNet_ - neutrino reactions on nucleons and heavy nuclei - the mass fractions of all isotopes and the abundances of elements produced in this explosive environment are examined, see Fig. <a href="#ref1">(1)</a>. In total, 285129 reactions occur after the merge, among which are 206570 neutrino reactions on nuclei.
 <p align="center"> 
 <img alt="mass_elem_all_trajec_nsm_irena25" src="https://github.com/user-attachments/assets/95bd4712-018b-4e8b-82ba-27b8364d4050" />
 <br>
@@ -10,12 +10,13 @@ Figure <a name="ref1"></a>1: Nuclei synthesized in the kilonova explosion simula
 
 PD: comment more on the results. 
 
-PD: We also study the effect of the inclusion of neutrino reactions in our simulation compared with the original _WinNet_ example. The results indicate that there are no significant differences between calculations with and without the neutrino reactions. Moreover, the simulations take much longer time, thus we recommend carefully considering what to include in simulations to balance between spending computational resources and learning new knowledge. 
+We also study the effect of the inclusion of neutrino reactions in our simulation compared with the original _WinNet_ example. The results indicate that there are no significant differences between calculations with and without the neutrino reactions. Moreover, the simulations take much longer time, thus we recommend carefully considering what to include in simulations to balance between spending computational resources and learning new knowledge. 
 
 # Magneto-Rotational Driven Supernova
 
 To study the nuclei formed via the r-process in MRSN, eight new trajectories (temperature-density profiles) are implemented based on the _WinNet_ example. Figures <a href="#ref2">(2)</a> and <a href="#ref3">(3)</a> show the fitting of the data provided by _WinNet_.
 <p align="center"> <img alt="fit_density_irena25" src="https://github.com/user-attachments/assets/bc0c5038-4add-4de4-b557-3d0290c35630" /> </p>
+
 Figure <a name="ref2"></a>2: Density, $\rho$, as a function of time for the example trajectory provided by _WinNet_ fitted to the expression below. After some time, the uncertainty becomes too small and it is not visible in the plot.
 
 $$
@@ -25,6 +26,7 @@ $$
 $$
 
 <p align="center"> <img alt="fit_temp_irena25" src="https://github.com/user-attachments/assets/91804241-2719-4f0d-ac5a-df4a525a5ced" /> </p>
+
 Figure <a name="ref3"></a>3: Temperature, $T$, as a function of time for the example trajectory provided by _WinNet_ fitted to the expression below. Note that though it is plotted, the uncertainty is too small to be visible in the plot.
 
 $$
@@ -35,7 +37,7 @@ T_0 \left( \dfrac{3\tau_T}{\mathrm{e}t} \right)^{2.5}, & \text{if } t > 3\tau_T
 \end{cases} \text{ with } T_0=10^{41.2\pm0.5} \text{ and } \tau_T=0.28 \pm 0.01 \text{  .}
 $$ 
 
-To generate the new trajectories, PD: we vary both $\tau_T$ and $\tau_\rho$ by a maximal amount of 5% on their original values. After generating these, the mass fractions and abundance of the nuclei produced in this explosive environment are studied.
+To generate the new trajectories, we vary both $\tau_T$ and $\tau_\rho$ by a maximal amount of $\pm 5$ % on their original values. After generating these, the mass fractions and abundance of the nuclei produced in this explosive environment are studied.
 <p align="center"> 
 <img alt="mass_elem_all_trajec_nsm_irena25" src="https://github.com/user-attachments/assets/2c1b31ae-9654-4306-ad0f-da65c550b389" /> <br>
 <img alt="mass_elem_avg_dev_nsm_irena25" src="https://github.com/user-attachments/assets/268ab401-4bff-477d-bfa5-eeaab37560b3" /> </p>
@@ -50,6 +52,6 @@ As our probe is centered on understanding the origin of matters in the universe,
 <p align="center">   
 <img alt="Avarages" src="https://github.com/user-attachments/assets/9250a7cb-a4ed-44c2-98f5-50e35d8330bf" />
 </p>
-Figure <a name="ref5"></a>5: Nuclei synthesized in both the neutron star mergers (NSM) and magneto-rotational driven supernova (MRSN) explosion simulations. The figure illustrates mass fraction as a function of the mass number (left-hand side plots) and abundance as a function of the atomic number (right-hand side plots). The lines shown are the average over all trajectories. 8 trajectories are considered for MRSN and 10 for NSM, as described before.  
+Figure <a name="ref5"></a>5: Nuclei synthesized in both the neutron star mergers (NSM, green series) and magneto-rotational driven supernova (MRSN) explosion simulations. The figure illustrates mass fraction as a function of the mass number (left-hand side plots, purple series) and abundance as a function of the atomic number (right-hand side plots). The lines shown are the average over all trajectories. 8 trajectories are considered for MRSN and 10 for NSM, as described before.  
 
 Make the analysis here...
