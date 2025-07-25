@@ -66,7 +66,7 @@ Another feature worth mentioning from our simulations is that elements Z = 43 (t
 # Free Neutron Mass Fraction
 
 <p align="center">   
- <img width="640" height="480" alt="TimevsY_good" src="https://github.com/user-attachments/assets/86de8e73-72e0-48ea-acdf-2b5d75a810e9" /> </p>
+ <img alt="TimevsY_good" src="https://github.com/user-attachments/assets/86de8e73-72e0-48ea-acdf-2b5d75a810e9" /> </p>
 
 Figure <a name="ref7"></a>6: Time evolution of the free neutron mass fraction for both neutron star mergers (NSM) and magneto-rotational driven supernova (MRSN). As we use several trajectories for both NSM and MRSN, the shaded zones cover the mass fractions of all trajectories for each astrophysical site.
 
