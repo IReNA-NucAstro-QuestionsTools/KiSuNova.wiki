@@ -47,6 +47,8 @@ Figure <a name="ref4"></a>4: Nuclei synthesized in our simulations of the magnet
 
 From figure [(4)](https://github.com/IReNA-NucAstro-QuestionsTools/KiSuNova/wiki/Results#ref4) one can observe that the majority of nuclei formed in MRSN have a mass number between 10 and 200 and atomic number between 8 and 80. It is relevant to note the absence of actinides in MRSN. Similarly to NSM, there is also another key feature that is related to the absence of Z = 43 (technetium, Tc) and Z = 61 (promethium, Pm).
 
+It can also be observed that varying the parameters does not shift the peaks of the mass fractions and abundances, but only changes their magnitudes. 
+
 # Comparison
 
 As our probe is centered on understanding the origin of matters in the universe, we also compare the mass fractions and element abundances for both NSM and MRSN in order to understand in which astrophysical environments light and heavy nuclei are produced, see figure <a href="#ref5">(5)</a>.
