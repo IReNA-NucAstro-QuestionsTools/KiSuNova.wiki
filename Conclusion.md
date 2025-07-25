@@ -11,6 +11,10 @@ Summary for MRSN:
 
 When comparing the two environments, we have found that NSM is capable of synthesizing superheavy neutron-rich elements, some of which are not reached by MRSN. Similarly, the remains of MRSN explosion subsume light to medium-mass nuclei, which are not remnants after the merger of two neutron stars. 
 
+### Data availability
+
+All data produced in this work can be found on [our GitHub repository](https://github.com/IReNA-NucAstro-QuestionsTools/KiSuNova), for both [NSM](https://github.com/IReNA-NucAstro-QuestionsTools/KiSuNova/tree/main/IReNA25_NSM) and [MRSN](https://github.com/IReNA-NucAstro-QuestionsTools/KiSuNova/tree/main/IReNA25_MRSN).
+
 ### Future work
 
 <p> The main improvement that we suggest for this work is generating a larger pool of trajectories, which includes better fitting to current data, for the magneto-rotational driven supernova, with a wider range of parameters from the original ones. <br>
