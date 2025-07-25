@@ -15,7 +15,7 @@ We also study the effect of the inclusion of neutrino reactions in our simulatio
 
 # Magneto-Rotational Driven Supernova
 
-To study the nuclei formed via the r-process in MRSN, eight new trajectories (temperature-density profiles) are implemented based on the _WinNet_ example. Figures <a href="#ref2">(2)</a> and <a href="#ref3">(3)</a> show the fitting of the data provided by _WinNet_: the data was fitted with the expressions suggested in reference <a href="#ref1">[5]</a>.
+To study the nuclei formed via the r-process in MRSN, eight new trajectories (temperature-density profiles) are implemented based on the _WinNet_ example. Figures <a href="#ref2">(2)</a> and <a href="#ref3">(3)</a> show the fitting of the data provided by _WinNet_: the data is fitted with the expressions suggested in reference <a href="#ref1">[5]</a>.
 <p align="center"> <img alt="fit_density_irena25" src="https://github.com/user-attachments/assets/bc0c5038-4add-4de4-b557-3d0290c35630" /> </p>
 
 Figure <a name="ref2"></a>2: Density, $\rho$, as a function of time for the example trajectory provided by _WinNet_ fitted to the expression below. After some time, the uncertainty becomes too small and it is not visible in the plot.
@@ -63,7 +63,7 @@ Currently, the physics community agrees that heavy nuclei, such as lanthanides a
 Another feature worth mentioning from our simulations is that elements Z = 43 (technetium, Tc) and Z = 61 (promethium, Pm) are absent in both the astrophysical environments studied. It might be an interesting question from both theoretical and experimental points of view to investigate the justification behind this observation. Nevertheless, we would like to suggest these have low abundances due to the fact there are no stable isotopes for both these elements.
 
 
-# Neutron abundance
+# Neutron Mass Fraction
 
 
 <p align="center">   
