@@ -1,16 +1,20 @@
 # Neutron Star Mergers
 
-After including the proposed modifitication to the neutron star merger (NSM) example from WinNet - neutrino reaction and nuclear heating - the mass fractions and abundance of the nuclei produced in this explosive environment were studied. However, there were no main differences between these calculations with the neutrino reactions and nuclear heating on and off. 
+After including the proposed modification to the NSM example from _WinNet_ - neutrino reactions PD: on nucleons and heavy nuclei - the mass fractions PD: of all isotopes and the abundances of elements produced in this explosive environment are examined, see Fig. <a href="#ref1">(1)</a></sup>. In total, 285129 reactions occur after the merge, among which are 206570 neutrino reactions on nuclei.
 <p align="center"> 
 <img alt="mass_elem_all_trajec_nsm_irena25" src="https://github.com/user-attachments/assets/95bd4712-018b-4e8b-82ba-27b8364d4050" />
 <br>
 <img alt="mass_elem_avg_dev_nsm_irena25" src="https://github.com/user-attachments/assets/f797d91d-52f3-4d77-a1f7-502a377fe204" />
 </p>
-Figure 1: Nuclei synthesized in the kilonova explosions simulated. Figure shows mass fraction as a function of the mass number (orange series, left-hand side plots) and abundance as a function of the atomic number (blue series, right-hand side plots). Average series is the average over all trajectories; uncertainty band is the standard deviation over all trajectories. 10 trajectories were considered, provided by WinNet's example. 
+Figure <a name="ref1"></a>1: Nuclei synthesized in the kilonova explosions simulated. Figure shows mass fraction as a function of the mass number (orange series, left-hand side plots) and abundance as a function of the atomic number (blue series, right-hand side plots). Average series is the average over all trajectories; uncertainty band is the standard deviation over all trajectories. 10 trajectories were considered, provided by WinNet's example. 
+
+PD: comment more on the results. 
+
+PD: We also study the effect of the inclusion of neutrino reactions in our simulation compared with the original _WinNet_ example. The results indicate that there are no significant differences between calculations with and without the neutrino reactions. Moreover, the simulations take much longer time, thus we recommend carefully considering what to include in simulations to balance between spending computational resources and learning new knowledge. 
 
 # Magneto-Rotational Driven Supernova
 
-To study the nuclei formed in magneto-rotational driven supernova (MRSN), eight new trajectories (temperature-density profiles) were implemented into WinNet's example. Figures 2 and 3 show the fitting of the data provided by WinNet.
+To study the nuclei formed via the r-process in MRSN, eight new trajectories (temperature-density profiles) are implemented based on the _WinNet_ example. Figures (2) and (3) show the fitting of the data provided by WinNet.
 <p align="center"> <img alt="fit_density_irena25" src="https://github.com/user-attachments/assets/bc0c5038-4add-4de4-b557-3d0290c35630" /> </p>
 Figure 2: Density, $\rho$, as a function of time for the example trajectory provided by WinNet (data) fitted by the expression below (fit). After some time, the uncertainty becomes too small and it is not visible in the plot.
 
