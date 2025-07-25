@@ -65,5 +65,9 @@ Another feature worth mentioning from our simulations is that elements Z = 43 (t
 
 
 --
+
+
 <a name="ref1"></a> [5] 
-<a name="ref1"></a> [6] Kasen, Daniel, et al. "Origin of the heavy elements in binary neutron-star mergers from a gravitational-wave event." Nature 551.7678 (2017): 80-84.
+
+
+<a name="ref1"></a> [6] Kasen, Daniel, et al. _Origin of the heavy elements in binary neutron-star mergers from a gravitational-wave event._ Nature 551.7678 (2017): 80-84.
