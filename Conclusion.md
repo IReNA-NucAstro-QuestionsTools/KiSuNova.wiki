@@ -1,11 +1,5 @@
 <p>  <img alt="Avarages2" src="https://github.com/user-attachments/assets/95cd2bd6-fc75-41a1-a21f-9eda818e7886" /> <br>
-Figure 5: Nuclei synthesized in both the neutron star mergers (NSM) and magneto-rotational driven supernova (MRSN) explosions simulated. Figure shows mass fraction as a function of the mass number (left-hand side plots) and abundance as a function of the atomic number (right-hand side plots). Average series is the average over all trajectories. 8 trajectories were considered for MRSN and 10 for NSM, as described before.</p>
-
-This is analysis: 
-
-<p> Currently, the physics community agrees that heavy nuclei, such as lanthanides and actinides, are primarily produced in neutron star mergers, PD: put a review paper here. The results in this work (figure 5) are in accordance with this, since it is evident that neutron star mergers (NSM) produce heavier nuclei. Key features of Z = 90 and 92 (thorium and uranium) are found in the NSM calculations, whereas they are not synthesized in MRSN explosion. </p>
-
-<p> Another feature worth mentioning from our simulations is that elements Z = 43 (technetium, Tc) and Z = 61 (promethium, Pm) are absent in both the astrophysical environments studied. It might be an interesting question from both theoretical and experimental points of view to investigate the justification behind this observation. Nevertheless, we would like to suggest that Z = 43 has low abundance due to the fact that it is primarily a synthetic element. PD: how's about Z = 61? </p>
+Figure 5: Nuclei synthesized in both the neutron star mergers (NSM) and magneto-rotational driven supernova (MRSN) explosions simulated. Figure shows mass fraction as a function of the mass number (left-hand side plots) and abundance as a function of the atomic number (right-hand side plots). Average series is the average over all trajectories. 8 trajectories were considered for MRSN and 10 for NSM.</p>
 
 Now conclusion:
 
