@@ -1,6 +1,6 @@
 # Neutron Star Mergers
 
-After including the proposed modification to the NSM example from _WinNet_ - neutrino reactions on nucleons and heavy nuclei - the mass fractions of all isotopes and the abundances of elements produced in this explosive environment are examined, see Fig. <a href="#ref1">(1)</a>. In total, 285129 reactions occur after the merge, among which are 206570 neutrino reactions on nuclei.
+After including the proposed modification to the NSM example from _WinNet_ - neutrino reactions on nucleons and heavy nuclei - the mass fractions of all isotopes and the abundances of elements produced in this explosive environment are examined, see Figure <a href="#ref1">(1)</a>. In total, 285129 reactions occur after the merge, among which are 206570 neutrino reactions on nuclei.
 <p align="center"> 
 <img alt="mass_elem_all_trajec_nsm_irena25" src="https://github.com/user-attachments/assets/95bd4712-018b-4e8b-82ba-27b8364d4050" />
 <br>
@@ -47,7 +47,7 @@ Figure <a name="ref4"></a>4: Nuclei synthesized in our simulations of the magnet
 
 # Comparison
 
-As our probe is centered on understanding the origin of matters in the universe, we also compare the mass fractions and element abundances for both NSM and MRSN in order to understand in which astrophysical environments light and heavy nuclei are produced, see Fig. <a href="#ref5">(5)</a>.
+As our probe is centered on understanding the origin of matters in the universe, we also compare the mass fractions and element abundances for both NSM and MRSN in order to understand in which astrophysical environments light and heavy nuclei are produced, see Figure <a href="#ref5">(5)</a>.
  
 <p align="center">   
 <img alt="Avarages" src="https://github.com/user-attachments/assets/9250a7cb-a4ed-44c2-98f5-50e35d8330bf" />
