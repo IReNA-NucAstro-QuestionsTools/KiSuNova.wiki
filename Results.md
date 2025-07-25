@@ -9,7 +9,7 @@ After including the proposed modification to the NSM example from _WinNet_ - neu
 
 Figure <a name="ref1"></a>1: Nuclei synthesized in the kilonova explosion simulations. Figure shows mass fraction as a function of the mass number (orange series, left-hand side plots) and abundance as a function of the atomic number (blue series, right-hand side plots). Average series is the average over all trajectories; uncertainty band is the standard deviation over all trajectories. 10 trajectories are taken into account, provided by WinNet's example. 
 
-From Figure <a href="#ref1">(1)</a> one can observe that the majority of nuclei formed in NSM have a mass number between 50 and 200 and atomic number between 20 and 80. A notable feature worth pointing out the presence of uranium and thorium features in NSM. There is also another key feature that is related to the absence of Z = 43 (technetium, Tc) and Z = 61 (promethium, Pm).
+From Figure <a href="#ref1">(1)</a> one can observe that the majority of nuclei formed in NSM have a mass number between 50 and 200 and atomic number between 20 and 80. A notable feature worth pointing out is the presence of uranium and thorium features in NSM. There is also another key feature that is related to the absence of Z = 43 (technetium, Tc) and Z = 61 (promethium, Pm).
 
 We also study the effect of the inclusion of neutrino reactions in our simulation compared with the original _WinNet_ example. The results indicate that there are no significant differences between calculations with and without the neutrino reactions. Moreover, the simulations take much longer time, thus we recommend carefully considering what to include in simulations to balance between spending computational resources and learning new knowledge. 
 
