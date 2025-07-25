@@ -42,9 +42,10 @@ To generate the new trajectories, we vary both $\tau_T$ and $\tau_\rho$ by a max
 <p align="center"> 
 <img alt="mass_elem_all_trajec_nsm_irena25" src="https://github.com/user-attachments/assets/2c1b31ae-9654-4306-ad0f-da65c550b389" /> <br>
 <img alt="mass_elem_avg_dev_nsm_irena25" src="https://github.com/user-attachments/assets/268ab401-4bff-477d-bfa5-eeaab37560b3" /> </p>
+
 Figure <a name="ref4"></a>4: Nuclei synthesized in our simulations of the magneto-rotational driven supernova explosion. Figure shows mass fraction as a function of the mass number (orange series, left-hand side plots) and abundance as a function of the atomic number (blue series, right-hand side plots). Average series is the average over all trajectories; Uncertainty band is the standard deviation over all trajectories. In total, 8 trajectories are considered, generated as described above. 
 
-
+From Figure [(4)](https://github.com/IReNA-NucAstro-QuestionsTools/KiSuNova/wiki/Results#ref4) one can observe that the majority of nuclei formed in MRSN have a mass number between 10 and 200 and atomic number between 8 and 80. It is relevant to note the absence of actinides in MRSN. Similarly to NSM, there is also another key feature that is related to the absence of Z = 43 (technetium, Tc) and Z = 61 (promethium, Pm).
 
 # Comparison
 
@@ -70,4 +71,4 @@ Another feature worth mentioning from our simulations is that elements Z = 43 (t
 <a name="ref1"></a> [5] 
 
 
-<a name="ref1"></a> [6] Kasen, Daniel, et al. _Origin of the heavy elements in binary neutron-star mergers from a gravitational-wave event._ Nature 551.7678 (2017): 80-84.
+<a name="ref1"></a> [6] Kasen, Daniel, et al. [_Origin of the heavy elements in binary neutron-star mergers from a gravitational-wave event_](https://www.nature.com/articles/nature24453). Nature 551.7678 (2017): 80-84.
